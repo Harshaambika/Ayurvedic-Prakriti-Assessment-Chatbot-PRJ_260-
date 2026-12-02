@@ -5,3 +5,5 @@ target/
 *.class
 *.log
 .env
+src/main/java/com/ayurveda/service/GeminiService.java
+src/main/java/com/ayurveda/service/GeminiService.java
